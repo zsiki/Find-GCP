@@ -20,7 +20,7 @@ A paper is available about this project in the Baltic Journal of Modern Computin
 [ArUco markers](http://chev.me/arucogen) are black and white square markers which have unique pattern and ID. [OpenCV](https://opencv.org) library has a modul to find ArUco markers in images (you should pip install).
 
 ```
-pip install opencv-python opencv-contrib-python PIL pil.imagetk numpy matplotlib
+pip install "opencv-python>=4.8,<5" "opencv-contrib-python>=4.8,<5" numpy matplotlib Pillow
 ```
 
 Clone the Find-GCP GitHub repo or download the zip file
